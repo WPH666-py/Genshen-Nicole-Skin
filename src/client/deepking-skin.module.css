@@ -1,0 +1,24 @@
+/* DeepKing skin palette (variables consumed by DeepKing skin converter)
+   配色取自壁纸原色：星辉夜蓝 #101c36 / 雪蓝瓷白 #f8fafe / 圣蓝 #4a8fd8 / 鎏金 #e0b350 */
+:root {
+  --bg-base: #f8fafe;
+  --text: #21456e;
+  --bg-layer-2: #e6eef8;
+  --bg-layer-3: #d4e2f2;
+  --border: #d4e2f2;
+  --interactive-bg-hover-solid: #d4e2f2;
+  --interactive-bg-active: #b8d4ec;
+  --label-secondary: #6f93b8;
+  --brand-primary: #4a8fd8;
+}
+.dark {
+  --dark-bg-base: #101c36;
+  --dark-text: #e0e8fa;
+  --dark-bg-layer-2: #0a1224;
+  --dark-bg-layer-3: #1c2c4e;
+  --dark-border: #1c2c4e;
+  --dark-interactive-bg-hover-solid: #1c2c4e;
+  --dark-interactive-bg-active: #2a4070;
+  --dark-label-secondary: #7a94b8;
+  --dark-brand-primary: #6fb8f0;
+}
